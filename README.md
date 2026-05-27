@@ -5,6 +5,7 @@ This project delivers an end-to-end customer intelligence engine for a US-based 
 
 ## Detailed Project Architecture & Directory Structure
 
+```text
 Customer_Intelligence/
 │
 ├── data/                             # Data Storage Layer
@@ -32,10 +33,12 @@ Customer_Intelligence/
 │
 ├── requirements.txt                  # Environment dependencies
 └── README.md                         # Project documentation
+```
 
 ## Workflow Pipeline & Data Lifecycle
 The project handles data systematically through an automated data lifecycle
 
+```text
 raw_dataset.csv
         ↓
 preprocessing.py
@@ -53,5 +56,4 @@ customer_intelligence.db
 queries.sql
         ↓
 Power BI Dashboard
-        ↓
-Final Business Recommendations
+```

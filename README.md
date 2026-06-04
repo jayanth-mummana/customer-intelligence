@@ -1,9 +1,14 @@
-# D2C Customer Intelligence & Retention Strategy
+# 🛍️ D2C Customer Intelligence & Retention Strategy
 
-## Project Overview & Business Objective
-This project delivers an end-to-end customer intelligence engine for a US-based Direct-to-Consumer (D2C) fashion brand. The core objective is to shift the brand away from expensive promotion dependency and toward sustainable, organic customer retention. 
+> **Project Overview & Business Objective**
+> 
+> This project delivers an end-to-end customer intelligence engine for a US-based Direct-to-Consumer (D2C) fashion brand. The core objective is to shift the brand away from expensive promotion dependency and toward a sustainable, organic customer retention model.
 
-## Detailed Project Architecture & Directory Structure
+---
+
+## 📂 Detailed Project Architecture
+
+The repository is structured to separate data, processing logic, and business deliverables clearly:
 
 ```text
 Customer_Intelligence/
@@ -35,26 +40,13 @@ Customer_Intelligence/
 └── README.md                         # Project documentation
 ```
 
-## Workflow Pipeline & Data Lifecycle
-The project handles data systematically through an automated data lifecycle
+## 🔄 Workflow Pipeline & Data Lifecycle
 
-```text
-raw_dataset.csv
-        ↓
-preprocessing.py
-        ↓
-cleaned_dataset.csv
-        ↓
-feature_engineering.py
-        ↓
-processed_dataset.csv
-        ↓
-database_push.py
-        ↓
-customer_intelligence.db
-        ↓
-queries.sql
-        ↓
-Power BI Dashboard
-```
+The project handles data systematically through an automated and reproducible lifecycle. Here is the step-by-step flow from raw data to visual intelligence:
 
+* **📥 Raw Data Ingestion:** Starts with `raw_dataset.csv`.
+* **🧹 Data Cleaning:** Processed through `preprocessing.py` ➔ Outputs `cleaned_dataset.csv`.
+* **⚙️ Feature Engineering:** Processed through `feature_engineering.py` ➔ Outputs `processed_dataset.csv`.
+* **🗄️ Database Integration:** Executed by `database_push.py` ➔ Generates the relational `customer_intelligence.db`.
+* **🔍 Analytics & Logic:** Business rules applied via `queries.sql`.
+* **📊 Visual Intelligence:** Final data fed into the Power BI Dashboard for stakeholder consumption.
